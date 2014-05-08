@@ -1,1 +1,19 @@
 # Home
+
+## general
+
+[RailsGirls Guides](http://guides.railsgirls.com/)
+
+[HumanCoders/railspremierspas](https://github.com/HumanCoders/railspremierspas)
+
+## installing
+
+[railsinstaller ditching osx support](https://groups.google.com/forum/#!topic/railsinstaller/zY4X4Ubr4f8).
+
+[tokaido 1.0](https://github.com/tokaido/tokaidoapp/releases)
+
+[RailsBridge installfest](http://docs.railsbridge.org/installfest/)
+
+## curriculum
+
+
