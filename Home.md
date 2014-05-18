@@ -12,8 +12,9 @@
 
 [tokaido 1.0](https://github.com/tokaido/tokaidoapp/releases)
 
+[Installing Ruby on Rails w/ tokaido on RailsApps](https://railsapps.github.io/tokaido-mac.html)
+
 [RailsBridge installfest](http://docs.railsbridge.org/installfest/)
 
 ## curriculum
-
 
