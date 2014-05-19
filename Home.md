@@ -6,6 +6,8 @@
 
 [HumanCoders/railspremierspas](https://github.com/HumanCoders/railspremierspas)
 
+[Ruby Glossaire on CodeAcademy](http://www.codecademy.com/fr/glossary/ruby)
+
 ## installing
 
 [railsinstaller ditching osx support](https://groups.google.com/forum/#!topic/railsinstaller/zY4X4Ubr4f8).
