@@ -12,7 +12,9 @@
 
 [railsinstaller ditching osx support](https://groups.google.com/forum/#!topic/railsinstaller/zY4X4Ubr4f8).
 
-[tokaido 1.0](https://github.com/tokaido/tokaidoapp/releases)
+==> [RubyInstaller on Windows](http://rubyinstaller.org/)
+
+==> [tokaido 1.0 on Mac](https://github.com/tokaido/tokaidoapp/releases)
 
 [Installing Ruby on Rails w/ tokaido on RailsApps](https://railsapps.github.io/tokaido-mac.html)
 
