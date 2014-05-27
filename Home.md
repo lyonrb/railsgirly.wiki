@@ -8,6 +8,8 @@
 
 [Ruby Glossaire on CodeAcademy](http://www.codecademy.com/fr/glossary/ruby)
 
+[Apprenez Ruby en vingt minutes](https://www.ruby-lang.org/fr/documentation/quickstart/) sur ruby-lang.org
+
 ## installing
 
 [railsinstaller ditching osx support](https://groups.google.com/forum/#!topic/railsinstaller/zY4X4Ubr4f8).
