@@ -24,7 +24,7 @@
 
 ### gems
 
---no-ri --no-rdoc plz
+`--no-ri --no-rdoc` plz
 
 ## curriculum
 
