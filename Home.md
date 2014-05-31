@@ -22,5 +22,9 @@
 
 [RailsBridge installfest](http://docs.railsbridge.org/installfest/)
 
+### gems
+
+--no-ri --no-rdoc plz
+
 ## curriculum
 
