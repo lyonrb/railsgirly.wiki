@@ -18,6 +18,10 @@
 
 ==> [RubyInstaller on Windows](http://rubyinstaller.org/)
 
+tout en x86 !!!
+
+next:
+
     gem install rails
 
 Si besoin :
