@@ -16,6 +16,11 @@
 
 ==> [RubyInstaller on Windows](http://rubyinstaller.org/)
 
+Si besoin :
+
+[DevKit](https://github.com/oneclick/rubyinstaller/wiki/Development-Kit), bien lire les instructions !
+[Imagemagick](http://www.imagemagick.org/script/binary-releases.php#windows)
+
 ## OSX 
 
 Installer Command Line Tools in Mac OS X d'abord !
