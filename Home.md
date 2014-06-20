@@ -16,9 +16,12 @@
 
 ==> [RubyInstaller on Windows](http://rubyinstaller.org/)
 
+    gem install rails
+
 Si besoin :
 
 [DevKit](https://github.com/oneclick/rubyinstaller/wiki/Development-Kit), bien lire les instructions !
+
 [Imagemagick](http://www.imagemagick.org/script/binary-releases.php#windows)
 
 ## OSX 
@@ -44,6 +47,8 @@ Taper cette commande dans le terminal:
 ## gems
 
 `--no-ri --no-rdoc` plz
+
+dans ~/.gemrc
 
 # curriculum
 
