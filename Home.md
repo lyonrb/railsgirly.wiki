@@ -16,6 +16,16 @@
 
 ==> [RubyInstaller on Windows](http://rubyinstaller.org/)
 
+## OSX 
+
+Installer Command Line Tools in Mac OS X d'abord !
+
+Taper cette commande dans le terminal:
+
+    xcode-select --install
+
+![](http://railsapps.github.io/images/installing-mavericks-popup.png)
+
 ==> [tokaido 1.0 on Mac](https://github.com/tokaido/tokaidoapp/releases)
 
 [Installing Ruby on Rails w/ tokaido on RailsApps](https://railsapps.github.io/tokaido-mac.html)
