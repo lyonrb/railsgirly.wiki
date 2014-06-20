@@ -48,7 +48,7 @@ Taper cette commande dans le terminal:
 osx-gcc-installer ?
 [homebrew](http://brew.sh/) + [ruby-install](https://github.com/postmodern/ruby-install) ?
 
-[](http://i.imgur.com/Zh8dD7v.png)
+![](http://i.imgur.com/Zh8dD7v.png)
 
 ## gems
 
