@@ -1,4 +1,3 @@
-
 # general
 
 [RailsGirls Guides](http://guides.railsgirls.com/)
@@ -8,6 +7,8 @@
 [Ruby Glossaire on CodeAcademy](http://www.codecademy.com/fr/glossary/ruby)
 
 [Apprenez Ruby en vingt minutes](https://www.ruby-lang.org/fr/documentation/quickstart/) sur ruby-lang.org
+
+[Ruby Style Guide en français](http://koin.github.io/2014/05/15/ruby-style-guide.html)
 
 # installing
 
