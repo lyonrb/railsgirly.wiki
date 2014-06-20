@@ -1,5 +1,7 @@
 # general
 
+https://speakerdeck.com/railsgirls/bentobox-template-a3
+
 [RailsGirls Guides](http://guides.railsgirls.com/)
 
 [HumanCoders/railspremierspas](https://github.com/HumanCoders/railspremierspas)
