@@ -12,6 +12,8 @@
 
 # installing
 
+[RailsBridge installfest](http://docs.railsbridge.org/installfest/)
+
 ## Windows
 
 ==> [RubyInstaller on Windows](http://rubyinstaller.org/)
@@ -42,7 +44,11 @@ Taper cette commande dans le terminal:
 
 [Installing Ruby on Rails w/ tokaido on RailsApps](https://railsapps.github.io/tokaido-mac.html)
 
-[RailsBridge installfest](http://docs.railsbridge.org/installfest/)
+### version < Mavericks
+osx-gcc-installer ?
+[homebrew](http://brew.sh/) + [ruby-install](https://github.com/postmodern/ruby-install) ?
+
+[](http://i.imgur.com/Zh8dD7v.png)
 
 ## gems
 
