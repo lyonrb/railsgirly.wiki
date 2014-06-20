@@ -1,6 +1,5 @@
-# Home
 
-## general
+# general
 
 [RailsGirls Guides](http://guides.railsgirls.com/)
 
@@ -10,7 +9,7 @@
 
 [Apprenez Ruby en vingt minutes](https://www.ruby-lang.org/fr/documentation/quickstart/) sur ruby-lang.org
 
-## installing
+# installing
 
 [railsinstaller ditching osx support](https://groups.google.com/forum/#!topic/railsinstaller/zY4X4Ubr4f8).
 
@@ -32,10 +31,10 @@ Taper cette commande dans le terminal:
 
 [RailsBridge installfest](http://docs.railsbridge.org/installfest/)
 
-### gems
+## gems
 
 `--no-ri --no-rdoc` plz
 
-## curriculum
+# curriculum
 
 BentoBox : http://vimeo.com/54912357
