@@ -12,7 +12,7 @@
 
 # installing
 
-[railsinstaller ditching osx support](https://groups.google.com/forum/#!topic/railsinstaller/zY4X4Ubr4f8).
+## Windows
 
 ==> [RubyInstaller on Windows](http://rubyinstaller.org/)
 
@@ -22,6 +22,10 @@ Si besoin :
 [Imagemagick](http://www.imagemagick.org/script/binary-releases.php#windows)
 
 ## OSX 
+
+[railsinstaller ditching osx support](https://groups.google.com/forum/#!topic/railsinstaller/zY4X4Ubr4f8).
+
+-> tokaido.app
 
 Installer Command Line Tools in Mac OS X d'abord !
 
