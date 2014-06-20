@@ -63,3 +63,9 @@ dans ~/.gemrc
 # curriculum
 
 BentoBox : http://vimeo.com/54912357
+
+### git 
+
+[github for mac](https://mac.github.com)
+
+[github for windows](https://windows.github.com)
