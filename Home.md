@@ -32,6 +32,9 @@ Si besoin :
 
 [Imagemagick](http://www.imagemagick.org/script/binary-releases.php#windows)
 
+:bulb: 
+
+
 ## OSX 
 
 [railsinstaller ditching osx support](https://groups.google.com/forum/#!topic/railsinstaller/zY4X4Ubr4f8).
