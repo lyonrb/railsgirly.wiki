@@ -20,7 +20,7 @@ https://speakerdeck.com/railsgirls/bentobox-template-a3
 
 ## gems
 
-`--no-ri --no-rdoc` plz
+`--no-ri --no-rdoc` plz (ou `--no-document` dans les versions récentes)
 
 dans ~/.gemrc
 
