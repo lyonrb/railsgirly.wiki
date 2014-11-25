@@ -1,5 +1,7 @@
 # le concept de la bentobox
 
+cf. http://blog.railsgirls.com/post/20405930015/bentobox-learn-the-language-of-technology
+
 RailsGirls est un événement d'initiation qui vise plus à donner des concepts généraux plutôt qu'une formation technique poussée.
 
 see [Bentobox Model for Understanding Technology Stacks](http://railsgirls.com/materials) By Linda Liukas
