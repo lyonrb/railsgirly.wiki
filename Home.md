@@ -4,15 +4,17 @@
 
 [[ressources pour continuer l'aventure|ressources]]
 
-# general
+[[concept de Bento Box pour expliquer les stack web|bentobox]]
 
-https://speakerdeck.com/railsgirls/bentobox-template-a3
+# general
 
 [RailsGirls Guides](http://guides.railsgirls.com/)
 
-[HumanCoders/railspremierspas](https://github.com/HumanCoders/railspremierspas)
-
 [Ruby Glossaire on CodeAcademy](http://www.codecademy.com/fr/glossary/ruby)
+
+## [fr]
+
+[HumanCoders/railspremierspas](https://github.com/HumanCoders/railspremierspas)
 
 [Apprenez Ruby en vingt minutes](https://www.ruby-lang.org/fr/documentation/quickstart/) sur ruby-lang.org
 
@@ -23,10 +25,6 @@ https://speakerdeck.com/railsgirls/bentobox-template-a3
 `--no-ri --no-rdoc` plz (ou `--no-document` dans les versions récentes)
 
 dans ~/.gemrc
-
-# curriculum
-
-BentoBox : http://vimeo.com/54912357
 
 ### git 
 
