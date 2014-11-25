@@ -1,3 +1,9 @@
+# TOC
+
+[[conseils pour les coaches|coaches]]
+
+[[ressources pour continuer l'aventure|ressources]]
+
 # general
 
 https://speakerdeck.com/railsgirls/bentobox-template-a3
