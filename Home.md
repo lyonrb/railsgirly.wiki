@@ -28,6 +28,8 @@ dans ~/.gemrc
 
 ### git 
 
+apps avec GUI de github pour installer plus rapidement :  
+
 [github for mac](https://mac.github.com)
 
 [github for windows](https://windows.github.com)
