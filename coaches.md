@@ -20,9 +20,6 @@ http://pragtob.wordpress.com/2012/08/14/4-lessons-learned-from-teaching-at-rails
 3. Don't forget to save the file
 4. Explain, but lie to simplify
 
-au niveau technique on va surement utiliser Nitrous.io donc sign up pour voir à quoi ça ressemble :
-https://www.nitrous.io/users/sign_up
-
 on va aussi respecter les [social rules](https://www.recurse.com/manual#sub-sec-social-rules) du Recurse Center (Hacker School) de NYC :
 
 No feigning surprise
