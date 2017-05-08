@@ -22,7 +22,7 @@ http://pragtob.wordpress.com/2012/08/14/4-lessons-learned-from-teaching-at-rails
 
 on va aussi respecter les [social rules](https://www.recurse.com/manual#sub-sec-social-rules) du Recurse Center (Hacker School) de NYC :
 
-No feigning surprise
+No feigning surprise ([voir aussi](https://jvns.ca/blog/2017/04/27/no-feigning-surprise/))
 
 No well-actually's
 
